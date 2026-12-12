@@ -23,16 +23,16 @@ plug_h     = 14.0;     // plug length. The cup's top diameter should fall
                        // between plug_d_bot and plug_d_top.
 
 /* ---------- collar ---------- */
-collar_d   = 19.0;
-collar_t   = 3.0;
+collar_d   = 15.5;     // just past the plug top; set to 0 for no rim
+collar_t   = 2.0;
 
 /* ---------- candle bore ---------- */
 candle_d   = 5/16 * in;   // 7.94, base of the Hanukkah candle
-bore_d_top = 8.6;      // at the collar face
-bore_d_bot = 7.6;      // at the bottom of the bore
-bore_dep   = 12.0;     // how deep the candle sits
+bore_d_top = 9.6;      // at the collar face
+bore_d_bot = 8.6;      // at the bottom of the bore
+bore_dep   = 10.0;     // how deep the candle sits
 rib_n      = 4;
-rib_h      = 0.45;     // how far each rib stands in from the bore wall.
+rib_h      = 0.30;     // how far each rib stands in from the bore wall.
                        // Raise it if the candle is loose; lower it if the
                        // candle won't go in.
 rib_w      = 1.2;
@@ -42,7 +42,7 @@ top_z = plug_h + collar_t;
 
 module body() {
     cylinder(d1 = plug_d_bot, d2 = plug_d_top, h = plug_h);
-    translate([0, 0, plug_h]) cylinder(d = collar_d, h = collar_t);
+    translate([0, 0, plug_h]) cylinder(d = max(collar_d, plug_d_top), h = collar_t);
 }
 
 module bore() {

@@ -12,8 +12,8 @@ Christmas spinner (pyramid) made for fatter candles. Print one per candle cup.
 - **Plug:** a cone, Ø10 mm at the tip to Ø14 mm under the collar, 14 mm long. The
   spinner's cup flares outward going up, so the cone wedges in wherever its
   diameter matches the cup.
-- **Collar:** Ø19 × 3 mm, sits on the cup's rim.
-- **Bore:** 12 mm deep, Ø8.6 at the mouth narrowing to Ø7.6, with four crush ribs
+- **Collar:** Ø15.5 × 2 mm, a small lip on the cup's rim (`collar_d = 0` for none).
+- **Bore:** 10 mm deep, Ø9.6 at the mouth narrowing to Ø8.6, with four 0.3 mm crush ribs
   that bite into the wax. Push the candle in with a slight twist.
 
 ## Fit parameters
